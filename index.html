@@ -221,6 +221,8 @@ input.num{width:70px;font-family:inherit;font-size:1rem;font-weight:700;padding:
   .sp-head{cursor:default;}
 }
 #print-root{display:none;} /* only ever visible to the printer (see @media print) */
+/* touch sizes: every control at least 44px (fingers on school tablets) */
+.mini-btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center;}
 </style>
 </head>
 <body>
@@ -232,7 +234,7 @@ input.num{width:70px;font-family:inherit;font-size:1rem;font-weight:700;padding:
     <h1 class="top-title">🏫 Classroom<span class="jp">教室(きょうしつ)</span></h1>
     <p class="top-sub" id="top-sub">Grammar book · Worksheet Forge · Hero Cards!<br>Print it, write it, level up!<br><span class="dj">ぶんぽうの本(ほん)・プリント工房(こうぼう)・ヒーローカード！プリントして、書(か)いて、レベルアップしよう！</span></p>
     <div class="mini-row">
-      <a class="mini-btn" href="https://herosproof.github.io">🏠 Home</a>
+      <a class="mini-btn" href="https://herosproof.com/">🏠 Home</a>
       <button class="mini-btn on" id="furi-btn" type="button">Furigana ふりがな：ON</button>
     </div>
   </header>
