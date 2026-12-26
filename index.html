@@ -436,6 +436,8 @@ document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=
   window.scrollTo({top:0});
 }));
 
+if(location.hash==='#prints')document.querySelector('[data-go=prints]').click(); /* links from the Sugoroku page */
+
 rubifyTree(document.querySelector('.wrap')); /* static markup → furigana on top */
 
 /* ── seeded RNG (seed printed on every sheet footer) ── */
